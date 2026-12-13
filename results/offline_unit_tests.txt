@@ -1,0 +1,17 @@
+test_blank_text_document_is_rejected (test_core.CoreTests.test_blank_text_document_is_rejected) ... ok
+test_default_faq_has_twenty_two_entries (test_core.CoreTests.test_default_faq_has_twenty_two_entries) ... ok
+test_empty_input_is_rejected (test_core.CoreTests.test_empty_input_is_rejected) ... ok
+test_empty_model_reply_uses_fallback (test_core.CoreTests.test_empty_model_reply_uses_fallback) ... ok
+test_history_is_limited_to_four_messages (test_core.CoreTests.test_history_is_limited_to_four_messages) ... ok
+test_long_input_is_rejected (test_core.CoreTests.test_long_input_is_rejected) ... ok
+test_numeric_only_input_is_rejected (test_core.CoreTests.test_numeric_only_input_is_rejected) ... ok
+test_paraphrase_retrieves_order_tracking_faq (test_core.CoreTests.test_paraphrase_retrieves_order_tracking_faq) ... ok
+test_prompt_marker_is_blocked_case_insensitively (test_core.CoreTests.test_prompt_marker_is_blocked_case_insensitively) ... ok
+test_rag_no_match_falls_back_without_calling_llm (test_core.CoreTests.test_rag_no_match_falls_back_without_calling_llm) ... ok
+test_text_document_is_split_into_entries (test_core.CoreTests.test_text_document_is_split_into_entries) ... ok
+test_unknown_question_has_no_retrieval_match (test_core.CoreTests.test_unknown_question_has_no_retrieval_match) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.035s
+
+OK

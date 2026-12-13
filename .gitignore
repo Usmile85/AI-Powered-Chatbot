@@ -1,0 +1,19 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+.DS_Store
+
+# Local tools and editor settings
+.claude/
+.vscode/
+
+# Submission and personal files (not part of the application)
+*.zip
+docs/old_draft/
+docs/VIVA_STUDY_GUIDE.md
+docs/FINALISATION_NOTES.md
+Message to Professor.txt
+AI Powered Customer Chat - Capstone Report.docx

@@ -1,0 +1,11 @@
+﻿ID,Status,FAQ,Offline output
+Q01,fallback,-,"I'm sorry, I don't have information about that. Please contact our support team at support@shopeasy.example or call 1800-000-0000 (sample number) for further help."
+Q02,answered,F04,Delivery is free for orders above ₹499. A delivery charge of ₹49 applies to orders of ₹499 or less.
+Q03,fallback,-,"I'm sorry, I don't have information about that. Please contact our support team at support@shopeasy.example or call 1800-000-0000 (sample number) for further help."
+Q04,answered,F09,"The amount is refunded automatically to the original payment method within 5–7 business days. If it is not received, contact customer support with your transaction ID."
+Q05,answered,F02,"You can cancel from My Orders > Cancel within 1 hour of placing the order. After that, the order cannot be cancelled, but eligible items can be returned after delivery."
+Q06,fallback,-,"I'm sorry, I don't have information about that. Please contact our support team at support@shopeasy.example or call 1800-000-0000 (sample number) for further help."
+Q07,answered,F13,"Refunds are processed within 5–7 business days after the returned item passes quality check, to the original payment method."
+Q08,fallback,-,"I'm sorry, I don't have information about that. Please contact our support team at support@shopeasy.example or call 1800-000-0000 (sample number) for further help."
+Q09,fallback,-,"I'm sorry, I don't have information about that. Please contact our support team at support@shopeasy.example or call 1800-000-0000 (sample number) for further help."
+Q10,fallback,-,"I'm sorry, I don't have information about that. Please contact our support team at support@shopeasy.example or call 1800-000-0000 (sample number) for further help."

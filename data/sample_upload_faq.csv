@@ -1,0 +1,14 @@
+faq_id,category,question,answer,keywords
+ORD001,Orders,How can I track my order?,"Open My Orders, select the order, and choose Track Package. Tracking may take up to 24 hours to appear after dispatch.",order tracking
+ORD002,Orders,Can I change my delivery address?,You can change the address before the order is packed. Contact support with your order number as soon as possible.,address change
+ORD003,Orders,How long does delivery take?,Standard delivery usually takes 3–5 business days. Remote locations may require additional time.,delivery time
+RET001,Returns,What is your return window?,"Unused items in their original packaging can be returned within 30 days of delivery, subject to product exclusions.",return policy
+RET002,Returns,How do I start a return?,"Visit My Orders, choose the item, select Return Item, and follow the instructions to generate a return request.",start return
+RET003,Returns,When will I receive my refund?,"After the returned item passes inspection, refunds are generally processed within 5–7 business days. Bank posting times may vary.",refund timeline
+PAY001,Payments,Which payment methods are accepted?,"We accept major credit and debit cards, UPI, and net banking. Cash on delivery is available for eligible PIN codes.",payment methods
+PAY002,Payments,My payment failed but money was deducted. What should I do?,"Wait up to 5 business days for an automatic reversal. If the amount is not returned, contact support with the transaction reference.",failed payment
+ACC001,Account,How can I reset my password?,Select Forgot Password on the sign-in page and follow the secure reset link sent to your registered email address.,password reset
+ACC002,Account,How do I update my email address?,"Sign in, open Account Settings, and select Edit Email. You may be asked to verify the new address.",update email
+PRD001,Products,Are product warranties included?,Warranty coverage varies by product. Check the warranty section on the product page or the warranty card included in the package.,warranty
+PRD002,Products,How can I check product availability?,The product page displays current availability for the selected variant and delivery PIN code.,stock availability
+ESC001,Support,How can I speak to a human agent?,"If the help articles do not resolve your issue, use Contact Support and request a callback during service hours, 9 AM–6 PM IST, Monday–Saturday.",human support

@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#0EA5E9"
+backgroundColor = "#F0F9FF"
+secondaryBackgroundColor = "#E0F2FE"
+textColor = "#0C4A6E"
+font = "sans serif"
+
+[server]
+# Upload limit in MB; must match MAX_UPLOAD_MB in app.py
+maxUploadSize = 2
